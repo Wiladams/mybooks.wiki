@@ -1,5 +1,7 @@
-Welcome to the mybooks wiki!
-Here you will find a listing of various books on my shelves.  Mainly it's just so I can play with GitHub wiki pages.
+
+Here is a collection of books that are laying around my house.  I mainly wanted to create the list to try out GitHub wiki pages.  I did a book catalog as a web page quite some years back.  That's long since been lost to bitrot.
+
+Another thought for this kind of list would be to keep a running list in a .lua file, and then transform into these wiki pages.  Maybe that's what I will try, that way this repository can be a study in code as well as a simple web presentation.
 
 ### Mathematical Elements for Computer Graphics
 Author: David F. Fogers<br/>
